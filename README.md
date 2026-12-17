@@ -1,19 +1,21 @@
-###  Hi there 👋
+Hi there 👋
 
-#### 📖 My story: 
+📖 My story:
+I'm a React Native engineer with 5+ years of experience building mobile apps for iOS and Android, focused on performance and clean, maintainable code. I work remotely from Brazil.
 
-I'm a mobile software engineer with over 5 years of experience, specializing in development for mobile platforms at scale. I have been working remotely for Brazil. I have proven ability in React Native.
+I currently work at [Yampi](https://www.yampi.com.br/) as a Software Engineer, owning features from design to release and building backend APIs in PHP/Laravel.
 
-My mission is to deliver software that has a business impact with focus and onwership. I enjoy being involved in the full application development lifecycle, from conception and implementation to deployment, maintenance and monitoring. I proactively seek to implement best practices to ensure efficient and scalable solutions.
+I care about readable, well-tested code and about turning business requirements into clear technical decisions. I also give talks on mobile accessibility and use AI agents in my daily workflow to move faster.
 
-I write high quality, well-tested code with a focus on readability and maintainability. I translate business requirements into technical specifications, fostering clear communication and efficient execution.
+✨ Highlights:
 
-I enjoy the process of building new & cool things. I am really good at building fast and scalable mobile apps.
+* 🚀 Published 10+ apps across e-commerce and fitness
+* 📱 Store management app (React Native) with 100k+ downloads and 99% crash-free sessions
+* 🛍️ Yampi Shop: built the full PHP/Laravel backend of a post-purchase app for shoppers
+* 🏋️ White-label platform that let a client launch 10+ gym apps
 
-I currently work at [Yampi](https://www.yampi.com.br) as dev. mobile.
+* 💼 Professional experience: 5+ years
+* 🧑‍💻 Personal website: [davidrappa.com.br](https://davidrappa.com.br/)
+* 📫 Reach me: [davidrappa@outlook.com](mailto:davidrappa@outlook.com) or [LinkedIn](https://www.linkedin.com/in/davidcrappa/)
 
-- 👴 Professional exp.: 5yrs+
-- 🧑‍🏭 Personal website: [davidrappa.com.br](https://davidrappa.com.br)
-- 📫 Reach me: davidrappa@outlook.com or [Linkedin](https://www.linkedin.com/in/davidrappa1/)
-
-#### React Native | TypeScript | JavaScript | Firebase | Redux | ReactJS | Jest | React Native Testing Library | Xcode | React Navigation
+React Native | TypeScript | JavaScript | Expo | PHP | Laravel | Redux Toolkit | React Query | Zustand | Firebase | Jest | React Native Testing Library | Detox | Maestro
